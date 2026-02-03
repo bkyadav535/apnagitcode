@@ -6,7 +6,7 @@ this is fist git code
   </th>
 <body>
   <h1>This is first Repo</h1>
-
+<p>apna college</p>
   </body>
   <html>
 
